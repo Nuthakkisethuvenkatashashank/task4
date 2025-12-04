@@ -1,0 +1,30 @@
+
+.section {
+  background: rgb(100, 191, 233);
+  border: 2px solid rgba(14, 11, 11, 0.3);
+  border-radius: 10px;
+  box-shadow: 0 0 25px rgb(253, 249, 249);
+  padding: 40px 90px;
+  text-align: center;
+  transition: all 0.3s ease;
+  width: 350px; 
+  height: 350px;           
+  margin: 50px auto;        
+  background-repeat: no-repeat;
+  background-size: cover;
+
+ 
+}
+input,select,button{
+    width:80%;
+    padding:10px;
+    margin:8px 0;
+    font-size: 16px;
+    
+}
+button:hover{
+    background-color:pink;
+}
+h4{
+    margin-right: 60%;
+}
